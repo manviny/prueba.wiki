@@ -1,1 +1,4 @@
-Welcome to the prueba wiki!
+la etiqueta <b> muestra texto en negrita
+```html
+<b>negrita</b>
+```
