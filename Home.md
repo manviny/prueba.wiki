@@ -9,3 +9,5 @@ muestra texto en negrita
 muestra las fuentes 
 <cite>fuentes</cite>
 ```
+
+![tabla colores](http://saberespractico.com/wp-content/themes/imagination/Encuadrar%20(colores%20html).jpg)
